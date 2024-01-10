@@ -23,3 +23,5 @@
 * Detect & Respond: Main goal is to detect security incidents and respond appropriately. This involves monitoring systems, having an incident response plan, notifying stakeholders if a breach occurs.
 
 # Things I want to learn more about
+
+# Sources: https://resources.infosecinstitute.com/certifications/cissp/security-risk-management/
