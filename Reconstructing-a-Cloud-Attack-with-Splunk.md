@@ -11,7 +11,7 @@
 - So in short, a forward proxy sits between clients and internet servers while a reverse proxy sits between clients and origin servers.
 
 ## Explain to your manager why our organization might benefit from implementing a reverse proxy?
-###Implementing a reverse proxy can benefit our organization in several ways:
+### Implementing a reverse proxy can benefit our organization in several ways:
 - It can balance traffic loads across our web servers to prevent overload and improve uptime.
 - It adds an extra layer of protection from cyberattacks targeting our public-facing servers.
 - We can enable caching in the proxy to accelerate content delivery to users around the world.
